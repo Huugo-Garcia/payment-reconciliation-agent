@@ -1,0 +1,10 @@
+services:
+  api:
+    image: node:24
+    user: node
+    working_dir: /app
+    volumes:
+      - ./apps/api:/app
+    ports:
+      - "3000:3000"
+    command: npm run start:dev
